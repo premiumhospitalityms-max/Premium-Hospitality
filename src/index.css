@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-natural-bg: #FDFBF7;
+  --color-natural-dark: #2D2D2A;
+  --color-natural-sage: #5A5A40;
+  --color-natural-sage-light: #F5F5F0;
+  --color-natural-accent: #D4A373;
+  --color-natural-border: #E6E1D6;
+  --color-natural-border-light: #F0EEE6;
+}
+
+/* Premium Dark Mode / Late-Night Study Session Overrides */
+.dark {
+  --color-natural-bg: #121210;
+  --color-natural-dark: #F5F5F0;
+  --color-natural-sage: #A3A385;
+  --color-natural-sage-light: #242421;
+  --color-natural-accent: #E5B382;
+  --color-natural-border: #2D2D2A;
+  --color-natural-border-light: #20201E;
+
+  /* Force background changes for hardcoded hex layouts */
+  .bg-\[\#FDFBF7\],
+  [class*="bg-[#FDFBF7]"],
+  body,
+  #applet-viewport {
+    background-color: #121210 !important;
+  }
+
+  .bg-white,
+  [class*="bg-white"] {
+    background-color: #1A1A18 !important;
+  }
+
+  .bg-\[\#FAF9F5\],
+  [class*="bg-[#FAF9F5]"] {
+    background-color: #1E1E1B !important;
+  }
+
+  .bg-\[\#F5F5F0\],
+  [class*="bg-[#F5F5F0]"] {
+    background-color: #242421 !important;
+  }
+
+  /* Force text changes for hardcoded hex layout text */
+  .text-\[\#2D2D2A\],
+  [class*="text-[#2D2D2A]"],
+  h1, h2, h3, h4, h5, h6 {
+    color: #F5F5F0 !important;
+  }
+
+  .text-\[\#5A5A40\],
+  [class*="text-[#5A5A40]"] {
+    color: #A3A385 !important;
+  }
+
+  .text-\[\#7C7A72\],
+  [class*="text-[#7C7A72]"] {
+    color: #9E9C95 !important;
+  }
+
+  .text-gray-900, [class*="text-gray-900"] { color: #F5F5F0 !important; }
+  .text-gray-800, [class*="text-gray-800"] { color: #E6E1D6 !important; }
+  .text-gray-700, [class*="text-gray-700"] { color: #CCCCCC !important; }
+  .text-gray-600, [class*="text-gray-600"] { color: #9E9C95 !important; }
+  .text-gray-500, [class*="text-gray-500"] { color: #8C8A82 !important; }
+
+  /* Force border changes for standard elements */
+  .border-\[\#E6E1D6\],
+  [class*="border-[#E6E1D6]"],
+  .border {
+    border-color: #2D2D2A !important;
+  }
+
+  .border-\[\#F0EEE6\],
+  [class*="border-[#F0EEE6]"] {
+    border-color: #20201E !important;
+  }
+
+  .border-gray-100 { border-color: #20201E !important; }
+  .border-gray-200 { border-color: #2D2D2A !important; }
+
+  /* Interactive Elements, Inputs and Form Overrides */
+  input, textarea, select {
+    background-color: #121210 !important;
+    color: #E6E1D6 !important;
+    border-color: #2D2D2A !important;
+  }
+
+  input:focus, textarea:focus, select:focus {
+    border-color: #A3A385 !important;
+    outline: none !important;
+    box-shadow: 0 0 0 1px #A3A385 !important;
+  }
+
+  /* Specific component adjustments for Dark Mode */
+  .shadow-xs, .shadow-sm, .shadow-md, .shadow-lg, .shadow-2xl {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4) !important;
+  }
+
+  /* Keep premium badges visible but nicely balanced */
+  .bg-[#5A5A40] {
+    background-color: #4A4A33 !important;
+  }
+}
+

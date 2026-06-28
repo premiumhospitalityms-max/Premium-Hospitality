@@ -1,0 +1,6 @@
+{
+  "name": "PHMS-Class AI",
+  "description": "Interactive hospitality, tourism, and hotel management online learning platform powered by personalized AI study roadmaps, interactive quizzes, direct instructor AI messaging, and certificate generation.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
